@@ -1,60 +1,77 @@
-# 🎬 Vibe Pass – Online Movie Ticket Booking Platform
+<p align="center">
+  <img src="./assets/banner.png" alt="Vibe Pass Banner" width="100%">
+</p>
 
-Vibe Pass is a modern full-stack movie ticket booking platform that enables users to discover movies, choose their preferred seats, and book tickets securely online. The platform also provides theater owners with powerful tools to manage movies, showtimes, bookings, and customers through an intuitive admin dashboard.
+<h1 align="center">🎬 Vibe Pass</h1>
+
+<p align="center">
+A Modern Full-Stack Movie Ticket Booking Platform
+</p>
+
+<p align="center">
+
+[![Live Website](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://vibe-pass.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-Next.js-black?style=for-the-badge)]()
+[![Backend](https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge)]()
+[![Database](https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge)]()
+
+</p>
 
 ---
 
-## 🚀 Live Demo
+# 🌐 Live Website
 
-- 🌐 **Frontend:** https://vibe-pass.vercel.app/
-- ⚙️ **Backend API:** *(Add your backend URL here)*
+👉 https://vibe-pass.vercel.app/
 
 ---
 
 # 📖 Project Overview
 
-Vibe Pass simplifies the traditional movie ticket booking experience by allowing users to reserve seats anytime and from anywhere. It eliminates long queues while providing theater owners with a centralized management system.
+Vibe Pass is a modern online movie ticket booking platform that allows users to browse movies, explore showtimes, select seats, and book tickets securely from anywhere.
 
-The platform focuses on:
+The platform also provides an admin dashboard where theater owners can efficiently manage movies, theaters, showtimes, bookings, and customers.
 
-- 🎥 Easy movie discovery
-- 🪑 Real-time seat selection
-- 💳 Secure online payments
-- 🎟️ Digital ticket generation
-- 📱 Fully responsive user experience
-- 📊 Powerful admin management
+Its goal is to replace the traditional ticket booking process with a faster, smarter, and fully digital experience.
 
 ---
 
-# ✨ Features
+# 📸 Project Screenshot
+
+<p align="center">
+  <img src="./public/Screenshot%202026-07-14%20224220.png" alt="Vibe Pass Home" width="100%">
+</p>
+
+---
+
+# ✨ Core Features
 
 ## 👤 Authentication
 
-- Secure User Registration
-- Login & Logout
+- User Registration
+- Secure Login
 - Firebase Authentication
 - Protected Routes
-- User Profile Management
+- User Profile
 
 ---
 
-## 🎥 Movie Management
+## 🎥 Movie Browsing
 
-- Browse Movies
+- Browse Running Movies
+- Upcoming Movies
 - Search Movies
 - Filter by Genre
 - Filter by Language
-- View Movie Details
-- Upcoming & Running Movies
+- Movie Details
 
 ---
 
-## 🎫 Ticket Booking
+## 🎟 Ticket Booking
 
-- Real-time Showtime Availability
+- Real-time Showtimes
 - Interactive Seat Selection
 - Prevent Double Booking
-- Instant Booking Confirmation
+- Booking Confirmation
 - Booking History
 
 ---
@@ -62,76 +79,72 @@ The platform focuses on:
 ## 💳 Payment
 
 - Secure Online Payment
-- Booking Confirmation
-- Digital Ticket Generation
-- Email Notifications
+- Digital Ticket
+- Email Confirmation
 
 ---
 
-## 🛠️ Admin Dashboard
+## 🛠 Admin Dashboard
 
 - Manage Movies
 - Manage Theaters
 - Manage Showtimes
-- Manage Bookings
 - Manage Users
+- Manage Bookings
 - Dashboard Analytics
 
 ---
 
-## 📱 User Experience
+## 📱 Responsive Design
 
-- Responsive Design
-- Fast Performance
-- Modern UI
-- Smooth Navigation
+- Desktop
+- Tablet
+- Mobile Friendly
 
 ---
 
 # 👥 User Roles
 
-## 🎟️ Customer
+## 🎟 Customer
 
-Customers can:
+Customers can
 
-- Create an account
-- Login securely
-- Browse all movies
-- Search & filter movies
-- View movie details
-- Select preferred showtimes
-- Choose available seats
-- Make secure online payments
-- Download digital tickets
-- View booking history
-- Manage profile information
+- Register/Login
+- Browse Movies
+- View Movie Details
+- Select Seats
+- Book Tickets
+- Make Online Payments
+- Download Tickets
+- View Booking History
+- Update Profile
 
 ---
 
-## 🎬 Theater Owner / Admin
+## 🎬 Admin
 
-Admins can:
+Admins can
 
-- Manage Movies
-- Add/Edit/Delete Movies
+- Add Movies
+- Update Movies
+- Delete Movies
+- Manage Showtimes
 - Manage Theaters
-- Create Showtimes
-- Monitor Bookings
-- Manage Registered Users
-- View Dashboard Statistics
-- Handle Ticket Availability
+- View Bookings
+- Manage Users
+- Monitor Dashboard
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠 Tech Stack
 
 ## Frontend
 
 - Next.js
 - React.js
 - Tailwind CSS
-- Axios
 - React Hook Form
+- Axios
 
 ## Backend
 
@@ -155,39 +168,42 @@ Admins can:
 
 - Vercel
 
-## Version Control
+---
 
-- Git
-- GitHub
+# 📦 Main Dependencies
+
+## Frontend
+
+```
+next
+react
+tailwindcss
+axios
+firebase
+react-hook-form
+react-icons
+react-hot-toast
+```
+
+## Backend
+
+```
+express
+mongoose
+jsonwebtoken
+bcryptjs
+cors
+dotenv
+stripe
+nodemon
+```
 
 ---
 
-# 📂 Project Structure
-
-```
-Vibe-Pass
-│
-├── client
-│   ├── app
-│   ├── components
-│   ├── hooks
-│   ├── services
-│   └── utils
-│
-├── server
-│   ├── controllers
-│   ├── routes
-│   ├── models
-│   ├── middleware
-│   ├── config
-│   └── utils
-│
-└── README.md
-```
 
 ---
 
-# ⚙️ Installation
+# ⚙️ Installation Guide
 
 ## Clone Repository
 
@@ -195,22 +211,24 @@ Vibe-Pass
 git clone https://github.com/niloyahmadramjan/Vibe-Pass.git
 ```
 
-## Navigate
+Move to Project
 
 ```bash
 cd Vibe-Pass
 ```
 
-## Install Dependencies
+---
 
-Frontend
+## Install Frontend
 
 ```bash
 cd client
 npm install
 ```
 
-Backend
+---
+
+## Install Backend
 
 ```bash
 cd server
@@ -221,29 +239,33 @@ npm install
 
 # 🔑 Environment Variables
 
-Create a `.env` file.
-
-### Frontend
+Frontend
 
 ```env
 NEXT_PUBLIC_API_URL=
+
 NEXT_PUBLIC_FIREBASE_API_KEY=
+
 NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
+
 NEXT_PUBLIC_FIREBASE_PROJECT_ID=
 ```
 
-### Backend
+Backend
 
 ```env
 PORT=
+
 MONGODB_URI=
+
 JWT_SECRET=
+
 STRIPE_SECRET_KEY=
 ```
 
 ---
 
-# ▶️ Run Locally
+# ▶ Run Project
 
 Frontend
 
@@ -259,7 +281,7 @@ npm run dev
 
 ---
 
-# 📦 Build
+# 🚀 Build
 
 ```bash
 npm run build
@@ -267,33 +289,53 @@ npm run build
 
 ---
 
+# 🔗 Useful Links
+
+## 🌐 Live Website
+
+https://vibe-pass.vercel.app/
+
+## 📂 Frontend Repository
+
+https://github.com/shafayat783593/Vibe-Pass
+
+## 📧 Contact
+
+Email: shafayat783@gmail.com
+
+---
+
 # 🤝 Contributing
 
-Contributions are welcome!
+Contributions are always welcome.
 
-1. Fork the repository
-
-2. Create your feature branch
+### Fork Repository
 
 ```bash
-git checkout -b feature/YourFeature
+Fork this repository
 ```
 
-3. Commit your changes
+### Create Feature Branch
 
 ```bash
-git commit -m "Add Your Feature"
+git checkout -b feature/your-feature
 ```
 
-4. Push to your branch
+### Commit Changes
 
 ```bash
-git push origin feature/YourFeature
+git commit -m "Added new feature"
 ```
 
-5. Open a Pull Request
+### Push
 
-Please make sure your code follows the existing coding style and includes meaningful commit messages.
+```bash
+git push origin feature/your-feature
+```
+
+### Create Pull Request
+
+Submit a Pull Request with a clear description of your changes.
 
 ---
 
@@ -303,8 +345,8 @@ This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
+# ⭐ Support
 
-**MD. Niloy Ahmad Ramjan**
+If you like this project, please give it a ⭐ on GitHub.
 
-If you like this project, don't forget to ⭐ star the repository.
+It motivates me to build more awesome projects ❤️
