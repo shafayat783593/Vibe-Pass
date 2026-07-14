@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Vibe Pass Banner" width="100%">
+    <img src="./public/banner.png" alt="Vibe Pass Home" width="100%">
 </p>
 
 <h1 align="center">🎬 Vibe Pass</h1>
